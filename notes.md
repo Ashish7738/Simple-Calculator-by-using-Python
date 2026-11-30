@@ -1,2 +1,0 @@
-Check documentation
-Add comment
